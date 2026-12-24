@@ -1,0 +1,4 @@
+build/
+plots/
+trajectory_*.csv
+.DS_Store
